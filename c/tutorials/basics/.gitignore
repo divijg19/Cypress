@@ -1,0 +1,8 @@
+# Ignore compiled programs, keep sources and notes.
+*
+!*/
+!.gitignore
+!*.c
+!*.h
+!*.md
+!*.txt

@@ -1,0 +1,8 @@
+# Built programs sit next to their sources; dependency files live in .deps/.
+# Keep sources and data files, ignore everything else in the Week folders.
+Week_*/*
+!Week_*/*.c
+!Week_*/*.h
+!Week_*/*.md
+!Week_*/*.txt
+.deps/
